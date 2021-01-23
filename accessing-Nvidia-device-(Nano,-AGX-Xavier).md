@@ -1,4 +1,4 @@
-![xavier connecction](https://user-images.githubusercontent.com/42961200/105564636-69529800-5d66-11eb-97cf-9ad7e93cc100.png)### one sure way is to use ttyA* with baud rate of 115200
+### one sure way is to use ttyA* with baud rate of 115200
 1. install 'screen'
 2. dmesg | grep --color 'tty'
 3. sudo screen /dev/ttyACM0 115200
