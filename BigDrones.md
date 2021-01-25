@@ -56,10 +56,10 @@ https://drive.google.com/drive/folders/0B6bSLTlVnagfTFJqV0dwRGdGMWs
 ## 장소
 1. 장소: Starbucks R Garosugil ( https://starbucks.co.kr )
 2. 매주 화요일, 저녁 7시 30분~10시
-3. 시작: 2021년03월 08일
+3. 시작: 2021년03월 09일
   
 ## 스터디 공지 
-- [03월 05일 빅바이오:파트 1 - 1회차]( https://www.twitter.com/tonyleekorea )
+- [03월 09일 빅바이오:파트 1 - 1회차]( https://www.twitter.com/tonyleekorea )
 
  
 ## Schedule
